@@ -1,4 +1,4 @@
-# WDD430-Team16-Group_Project
+# WDD430-Team16-Group_Project/Handcrafted Haven
 
 ## Team Members
 - Demetrious M Shoniwa
@@ -7,13 +7,20 @@
 - Full Name 4
 
 ## Project Overview
-A web application where users can post local events — study sessions,
-intramural games, club meetups — and browse, filter, and RSVP to events
-posted by other users.
+Handcrafted Haven is a web marketplace connecting artisans with customers
+who appreciate handmade goods. Sellers can create profiles and list their
+handcrafted items; customers can browse, filter, and leave reviews and
+ratings.
 
 ## Core Features
-- User authentication
-- Create, edit, and delete events
-- Browse and filter events by category and date
-- RSVP / un-RSVP to events
+- Authenticated seller profiles with bio and item showcase
+- Product listings with description, price, and images
+- Browse and filter by category and price range
+- Reviews and ratings on products
+
+## Tech Stack
+- Frontend: Next.js
+- Backend: Node.js + [database TBD]
+- Deployment: Vercel
+- Project Management: GitHub Boards
 
